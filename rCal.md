@@ -4,7 +4,6 @@
 
 - Show the events created via rCal
 - Add integration with Apple Calendar, Google Calendar, Outlook, etc
-
 - Users should be able to define meeting slots for a specific event(say x)
 - Users can share the unique link(event x) with other users to book the specific event
 - Notify the invited users via email to integrate it with their calendar
