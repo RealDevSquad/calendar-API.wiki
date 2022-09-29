@@ -28,3 +28,7 @@
 
 - This will lead to better collaboration between the users
 - Creating our own calendar will allow users to view calendars of their connections and will enable better integration with other calendar apps as well
+
+# Stage 4
+- As we have the platform for scheduling events and users to add it to calendar, we will extend it to allow organizers to list the paid events and users can pay for it from rCal.
+- The tickets for the attendees will be created on rCal.
