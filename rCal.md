@@ -23,7 +23,8 @@
 - Users can view the public events of their connections by searching them on rCal
 - Expose public APIs to integrate to rCal on 3rd party applications
 
-![image](https://user-images.githubusercontent.com/22790328/193060343-8bc82e7e-7567-48d3-a9af-aa84a96738a4.png)
+<img src="https://user-images.githubusercontent.com/22790328/193060343-8bc82e7e-7567-48d3-a9af-aa84a96738a4.png" width="300">
+
 
 - This will lead to better collaboration between the users
 - Creating our own calendar will allow users to view calendars of their connections and will enable better integration with other calendar apps as well
